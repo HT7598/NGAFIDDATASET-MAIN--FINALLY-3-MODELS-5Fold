@@ -1,0 +1,12 @@
+{
+  "model_name": "convmhsa",
+  "accuracy_mean": 0.7107907383136741,
+  "accuracy_std": 0.0,
+  "f1_mean": 0.7042001787310098,
+  "f1_std": 0.0,
+  "roc_auc_mean": 0.7768411386593205,
+  "roc_auc_std": 0.0,
+  "folds": [
+    4
+  ]
+}
