@@ -44,6 +44,56 @@ Cross-validation outputs:
 - `outputs/inception/before_after_cv/summary.json`
 - `outputs/inception/before_after_cv/fold_*/...`
 
+## Run MiniRocket
+MiniRocket uses the local implementation in `minirocket-main/code` and writes all outputs into the `outputs/minirocket/` directory.
+
+### One fold
+
+```bash
+python minirocket_train_before_after_cv.py --only-fold 0
+```
+
+### Full 5-fold CV
+
+```bash
+python minirocket_train_before_after_cv.py
+```
+
+MiniRocket outputs:
+
+- `outputs/minirocket/before_after_cv/fold_0/metrics.json`
+- `outputs/minirocket/before_after_cv/fold_1/metrics.json`
+- `outputs/minirocket/before_after_cv/fold_2/metrics.json`
+- `outputs/minirocket/before_after_cv/fold_3/metrics.json`
+- `outputs/minirocket/before_after_cv/fold_4/metrics.json`
+- `outputs/minirocket/before_after_cv/cv_results.csv`
+- `outputs/minirocket/before_after_cv/summary.json`
+
+## Run ConvMHSA
+ConvMHSA uses a convolution stem plus multi-head self-attention blocks for the before/after task and writes outputs into `outputs/convmhsa/`.
+
+### One fold
+
+```bash
+python convmhsa_before_after_cv.py --only-fold 0
+```
+
+### Full 5-fold CV
+
+```bash
+python convmhsa_before_after_cv.py
+```
+
+ConvMHSA outputs:
+
+- `outputs/convmhsa/before_after_cv/fold_0/metrics.json`
+- `outputs/convmhsa/before_after_cv/fold_1/metrics.json`
+- `outputs/convmhsa/before_after_cv/fold_2/metrics.json`
+- `outputs/convmhsa/before_after_cv/fold_3/metrics.json`
+- `outputs/convmhsa/before_after_cv/fold_4/metrics.json`
+- `outputs/convmhsa/before_after_cv/cv_results.csv`
+- `outputs/convmhsa/before_after_cv/summary.json`
+
 ## Metrics
 The script reports and saves three metrics for each fold:
 
